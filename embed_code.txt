@@ -1,0 +1,12 @@
+Video URL:
+https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/8a197d3022efa16b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/8a197d3022efa16b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/acfa33439ae7fe662f5af726c606d431.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/041925bb5038d35529ecfd5d033febf7.ass
+  - unknown (Subtitle 3): https://user-images.lasyhost.tech/subtitles/dccb27c8bdb470914cec9914771f25f8.ass
+  - hin (Forced): https://user-images.lasyhost.tech/subtitles/cc5e6d3c86befa3307f2ffae15ab2b1d.ass
+  - hin (Subtitle 5): https://user-images.lasyhost.tech/subtitles/51574cd67cbb7a9986f5095a8a582707.ass
